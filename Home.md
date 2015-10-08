@@ -1,5 +1,5 @@
 
-El mercado de valores y la [inversión en forex](tradingconcfds.blogspot.com) es una avenida importante de inversión. El mercado de valores es un sector importante de la economía y una gran proporción de la población tiene alguna exposición a los valores a través de fondos de inversión, planes de pensiones o de propiedad de acciones e incluso cada vez mas gente realiza sus operaciones desde casa mediante trading online en forex. La inversión de valores puede ser para el crecimiento a largo plazo de los activos o transacciones de corto plazo para obtener ganancias rápidas.
+El mercado de valores y la [inversión en forex](http://www.tradingconcfds.blogspot.com) es una avenida importante de inversión. El mercado de valores es un sector importante de la economía y una gran proporción de la población tiene alguna exposición a los valores a través de fondos de inversión, planes de pensiones o de propiedad de acciones e incluso cada vez mas gente realiza sus operaciones desde casa mediante trading online en forex. La inversión de valores puede ser para el crecimiento a largo plazo de los activos o transacciones de corto plazo para obtener ganancias rápidas.
 
 
 ## Que es una accion
